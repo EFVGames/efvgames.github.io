@@ -35,6 +35,10 @@
   .fg p { color:#9aa3d6; }
   .fg h2 { letter-spacing:.06em; background:linear-gradient(90deg,#e9dcff,#b57bff); -webkit-background-clip:text; background-clip:text; color:transparent; }
   .fg .links a { color:#4da8ff; }
+  .android { display:inline-flex; align-items:center; gap:8px; margin-top:12px; padding:9px 18px; border-radius:12px;
+             background:var(--green); color:#04210f; font-weight:700; text-decoration:none; }
+  .android:hover { filter:brightness(1.1); }
+  .android svg { width:18px; height:18px; flex:none; }
   footer { margin-top:32px; color:var(--muted); font-size:.95rem; }
   a { color:var(--blue); }
   @media (max-width:420px) { .game { flex-direction:column; text-align:center; } .links { justify-content:center; } }
@@ -50,7 +54,7 @@
     <div>
       <h2>GRAVITY <span class="d">D</span><span class="o">O</span><span class="t">T</span></h2>
       <p>Don't move the ball. Change the world. A neon puzzle game with 150 levels.</p>
-      <p>Coming soon to Google Play.</p>
+      <a class="android" href="https://play.google.com/store/apps/details?id=com.efvgames.gravitydot" aria-label="Download Gravity Dot on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17l14-8.5z"/></svg>Available on Android</a>
       <div class="links">
         <a href="privacy/">Privacy Policy / Privacidad</a>
       </div>
@@ -62,7 +66,7 @@
     <div>
       <h2>PILE <span class="a">P</span><span class="p">O</span><span class="g">P</span></h2>
       <p>Chain same-colour shapes and watch them pop. A fast, colourful puzzle game with 1,500 levels.</p>
-      <p>Coming soon to Google Play.</p>
+      <a class="android" href="https://play.google.com/store/apps/details?id=com.efvgames.pilepop" aria-label="Download Pile Pop on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3.5v17l14-8.5z"/></svg>Available on Android</a>
       <div class="links">
         <a href="privacy/pilepop/">Privacy Policy / Privacidad</a>
         <a href="terms/pilepop/">Terms of Service / Condiciones</a>
